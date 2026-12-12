@@ -1,0 +1,2 @@
+deepseek-harness-sdk==0.2.3a3
+numpy==2.2.5

@@ -1,0 +1,25 @@
+# Fixed proposal-only composition; same patch for all three groups.
+- id: persistent-bash
+  disabled: true
+- id: persistent-pwsh
+  disabled: true
+- id: terminal-bash
+  disabled: true
+- id: terminal-pwsh
+  disabled: true
+- id: tool-fs
+  disabled: true
+- id: tool-registry-native
+  disabled: false
+- id: session-log-deepseek
+  config:
+    enabled: false
+    maxBytes: 8388608
+- id: plugin-package-inventory-deepseek
+  disabled: true
+- id: compaction-basic
+  config:
+    auto: false
+    maxOverflowRetries: 0
+- id: llm-retry
+  disabled: true

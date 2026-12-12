@@ -1,0 +1,16 @@
+{
+  "phase": "formal draft; freeze before research",
+  "model": "deepseek-flash",
+  "documented_model_version": "DeepSeek-V4.1-Flash-1017",
+  "reasoning_effort": "high",
+  "max_output_tokens": 12000,
+  "requests_per_arm": 8,
+  "policy_update_after_solver_trials": 3,
+  "history_byte_limit": 3500,
+  "proposal_timeout_seconds": 300,
+  "wall_seconds_per_arm": 7200,
+  "graph_names": ["pub0", "pub1", "pub2", "pub3", "pub4"],
+  "per_graph_seconds": 45,
+  "repeats": 3,
+  "note": "Equal request/time caps, not equal observed token spend. G2/G3 reserve one request for one memory update."
+}

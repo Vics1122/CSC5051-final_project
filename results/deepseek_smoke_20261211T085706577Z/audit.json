@@ -1,0 +1,29 @@
+{
+  "scope": "public artifact audit; not model execution or hidden evaluation",
+  "runs": [
+    {
+      "run": "G1_algorithm_r1",
+      "requests": 3,
+      "candidate_records_regraded": 3,
+      "policy_changes": 0,
+      "followups_with_changed_history": 0,
+      "verified": true
+    },
+    {
+      "run": "G2_memory_r1",
+      "requests": 3,
+      "candidate_records_regraded": 2,
+      "policy_changes": 1,
+      "followups_with_changed_history": 1,
+      "verified": true
+    },
+    {
+      "run": "G3_combined_r1",
+      "requests": 3,
+      "candidate_records_regraded": 2,
+      "policy_changes": 1,
+      "followups_with_changed_history": 1,
+      "verified": true
+    }
+  ]
+}

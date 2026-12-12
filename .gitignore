@@ -1,0 +1,22 @@
+# Hidden files and local execution state are never publication inputs.
+.*
+!.gitignore
+__pycache__/
+*.py[cod]
+*.key
+*.pem
+*.pfx
+*.p12
+*.env
+id_rsa*
+id_ed25519*
+*.zip
+*.log
+node_modules/
+campaigns/
+exports/
+runs/
+evaluator_runs/
+private/
+upstream/
+data/

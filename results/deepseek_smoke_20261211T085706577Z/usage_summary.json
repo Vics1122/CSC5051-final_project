@@ -1,0 +1,93 @@
+{
+  "scope": "this successful campaign only; root SDK usage events; previous failed attempts excluded",
+  "calls": [
+    {
+      "run": "G1_algorithm_r1",
+      "call": "01_solver",
+      "inputTokens": 1147,
+      "outputTokens": 1335,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 2482
+    },
+    {
+      "run": "G1_algorithm_r1",
+      "call": "02_solver",
+      "inputTokens": 876,
+      "outputTokens": 943,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 1819
+    },
+    {
+      "run": "G1_algorithm_r1",
+      "call": "03_solver",
+      "inputTokens": 441,
+      "outputTokens": 694,
+      "cacheReadTokens": 512,
+      "cacheWriteTokens": 0,
+      "totalTokens": 1647
+    },
+    {
+      "run": "G2_memory_r1",
+      "call": "01_solver",
+      "inputTokens": 1147,
+      "outputTokens": 1808,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 2955
+    },
+    {
+      "run": "G2_memory_r1",
+      "call": "02_policy",
+      "inputTokens": 1192,
+      "outputTokens": 1640,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 2832
+    },
+    {
+      "run": "G2_memory_r1",
+      "call": "03_solver",
+      "inputTokens": 470,
+      "outputTokens": 2427,
+      "cacheReadTokens": 768,
+      "cacheWriteTokens": 0,
+      "totalTokens": 3665
+    },
+    {
+      "run": "G3_combined_r1",
+      "call": "01_solver",
+      "inputTokens": 1147,
+      "outputTokens": 2460,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 3607
+    },
+    {
+      "run": "G3_combined_r1",
+      "call": "02_policy",
+      "inputTokens": 1188,
+      "outputTokens": 1039,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 2227
+    },
+    {
+      "run": "G3_combined_r1",
+      "call": "03_solver",
+      "inputTokens": 1238,
+      "outputTokens": 2413,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 3651
+    }
+  ],
+  "totals": {
+    "inputTokens": 8846,
+    "outputTokens": 14759,
+    "cacheReadTokens": 1280,
+    "cacheWriteTokens": 0,
+    "totalTokens": 24885
+  }
+}

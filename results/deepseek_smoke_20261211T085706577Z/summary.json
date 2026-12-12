@@ -1,0 +1,47 @@
+{
+  "backend": "harness",
+  "fixture_data": false,
+  "phase": "public real-Harness smoke; not formal results",
+  "hidden_evaluated": false,
+  "baseline": {
+    "graphs": 1,
+    "failures": 0,
+    "total_conflicts": 31,
+    "seconds": 32.98879129998386
+  },
+  "runs": [
+    {
+      "arm": "G1_algorithm",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 3,
+      "best_artifact": "C3",
+      "total_conflicts": 14,
+      "seconds": 93.27427039993927,
+      "policy_changes": 0,
+      "changed_history_followups": 0
+    },
+    {
+      "arm": "G2_memory",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 3,
+      "best_artifact": "C1",
+      "total_conflicts": 19,
+      "seconds": 121.3853637999855,
+      "policy_changes": 1,
+      "changed_history_followups": 1
+    },
+    {
+      "arm": "G3_combined",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 3,
+      "best_artifact": "C1",
+      "total_conflicts": 30,
+      "seconds": 132.90961149986833,
+      "policy_changes": 1,
+      "changed_history_followups": 1
+    }
+  ]
+}

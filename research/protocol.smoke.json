@@ -1,0 +1,16 @@
+{
+  "phase": "public real-Harness smoke; not formal results",
+  "model": "deepseek-flash",
+  "documented_model_version": "DeepSeek-V4.1-Flash-1017",
+  "reasoning_effort": "low",
+  "max_output_tokens": 32768,
+  "requests_per_arm": 3,
+  "policy_update_after_solver_trials": 1,
+  "history_byte_limit": 3500,
+  "proposal_timeout_seconds": 300,
+  "wall_seconds_per_arm": 1800,
+  "graph_names": ["pub0"],
+  "per_graph_seconds": 45,
+  "repeats": 1,
+  "note": "One visible graph for integration only; policy call consumes shared request budget. Use all five graphs for formal comparisons."
+}

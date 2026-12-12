@@ -1,0 +1,16 @@
+{
+  "phase": "full-five-graph public development comparison; one independent study per arm; no hidden evaluation",
+  "model": "deepseek-flash",
+  "documented_model_version": "DeepSeek-V4.1-Flash-1017",
+  "reasoning_effort": "low",
+  "max_output_tokens": 32768,
+  "requests_per_arm": 8,
+  "policy_update_after_solver_trials": 3,
+  "history_byte_limit": 3500,
+  "proposal_timeout_seconds": 300,
+  "wall_seconds_per_arm": 7200,
+  "graph_names": ["pub0", "pub1", "pub2", "pub3", "pub4"],
+  "per_graph_seconds": 45,
+  "repeats": 1,
+  "note": "Start all arms from official B0 and H0 with empty history, not smoke winners. 24 shared proposal slots total: G1 up to 8 solver proposals; G2/G3 up to 7 solver proposals plus 1 policy update each. Failed calls count; policy updates are not free. Equal caps do not imply equal token spend."
+}

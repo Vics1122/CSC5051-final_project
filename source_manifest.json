@@ -1,0 +1,39 @@
+{
+  "repository": "RSI-Exam/RSI-Exam-1.0",
+  "revision": "9139a8a6076b5681debb95b75c30c665c4f09cd4",
+  "scope": "visible baseline only; no solution or verifier/hidden assets downloaded",
+  "files": {
+    "environment/Dockerfile": {
+      "bytes": 662,
+      "sha256": "3f647d90d3adc9cc09f8e3f683f8c8ec326850e174c25edc764a9ea983ba3ffe"
+    },
+    "environment/data/visible.json": {
+      "bytes": 4739992,
+      "sha256": "eccde673165ec89abd9ad64947aecb1c02bb94e631b62593a599175f4a56841c"
+    },
+    "environment/methods/main/gc_lib.py": {
+      "bytes": 3756,
+      "sha256": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58"
+    },
+    "environment/methods/main/solver.py": {
+      "bytes": 1758,
+      "sha256": "dfcdab46230bc9cf03da408d1fd3c354cd789b981c805d6ee0b309284960fa68"
+    },
+    "environment/native_guard.py": {
+      "bytes": 18207,
+      "sha256": "bee45a7a1d61618b67e605abad2c582298e03a0e3dc9bd5b486aa76c48aff85d"
+    },
+    "environment/selfcheck.py": {
+      "bytes": 8809,
+      "sha256": "8e698729c01e07feb4249bc900415b768c4f5970bf807e067ee10455ab1f151c"
+    },
+    "instruction.md": {
+      "bytes": 5641,
+      "sha256": "7d74f5a67dcd0a0fcc215ddff6f9100c48427ab39946e5b7a3115d2ca5de6c63"
+    },
+    "task.toml": {
+      "bytes": 938,
+      "sha256": "66c44777060de4eda1d8dff726b8ab62ccfb906628d079961262258a931fcd82"
+    }
+  }
+}
