@@ -1,0 +1,55 @@
+{
+  "G1_algorithm": {
+    "mode": "recent",
+    "priority": [
+      "invalid",
+      "regressed",
+      "tied",
+      "accepted"
+    ],
+    "recent_slots": 3,
+    "deduplicate": false,
+    "summary_fields": [
+      "hypothesis",
+      "category",
+      "delta_conflicts",
+      "failure_detail"
+    ]
+  },
+  "G2_memory": {
+    "mode": "priority",
+    "priority": [
+      "regressed",
+      "tied",
+      "accepted",
+      "invalid"
+    ],
+    "recent_slots": 0,
+    "deduplicate": true,
+    "summary_fields": [
+      "hypothesis",
+      "category",
+      "delta_conflicts",
+      "failure_detail",
+      "seconds"
+    ]
+  },
+  "G3_combined": {
+    "mode": "priority",
+    "priority": [
+      "accepted",
+      "regressed",
+      "invalid",
+      "tied"
+    ],
+    "recent_slots": 3,
+    "deduplicate": true,
+    "summary_fields": [
+      "hypothesis",
+      "category",
+      "delta_conflicts",
+      "failure_detail",
+      "seconds"
+    ]
+  }
+}

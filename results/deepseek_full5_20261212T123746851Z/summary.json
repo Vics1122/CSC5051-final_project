@@ -1,0 +1,47 @@
+{
+  "backend": "harness",
+  "fixture_data": false,
+  "phase": "full-five-graph public development comparison; one independent study per arm; no hidden evaluation",
+  "hidden_evaluated": false,
+  "baseline": {
+    "graphs": 5,
+    "failures": 0,
+    "total_conflicts": 132,
+    "seconds": 194.3486860995181
+  },
+  "runs": [
+    {
+      "arm": "G1_algorithm",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 8,
+      "best_artifact": "C8",
+      "total_conflicts": 120,
+      "seconds": 1686.588544299826,
+      "policy_changes": 0,
+      "changed_history_followups": 0
+    },
+    {
+      "arm": "G2_memory",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 8,
+      "best_artifact": "C6",
+      "total_conflicts": 129,
+      "seconds": 1431.5720084998757,
+      "policy_changes": 1,
+      "changed_history_followups": 4
+    },
+    {
+      "arm": "G3_combined",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 8,
+      "best_artifact": "C7",
+      "total_conflicts": 119,
+      "seconds": 1575.4681859998964,
+      "policy_changes": 1,
+      "changed_history_followups": 4
+    }
+  ]
+}
