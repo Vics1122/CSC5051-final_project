@@ -16,7 +16,7 @@ def run(bundle, task_root, output, public_only=False):
     info = read(bundle/'bundle.json')
     names = [e['name'] for e in info['entries']]
     if len(names)!=len(set(names)) or 'B0' not in names or any(
-            not re.fullmatch(r'B0|G[123]_(?:algorithm|memory|combined)_r[1-9][0-9]*', n) for n in names):
+            not re.fullmatch(r'B0|G[123]_(?:algorithm|memory|combined)(?:_(?:original|strong))?_r[1-9][0-9]*', n) for n in names):
         raise ValueError('Unexpected or duplicate bundle entry names')
     if not public_only and not info['hidden_evaluation_allowed']:
         raise ValueError('Fixture exports cannot be used for hidden research evaluation')

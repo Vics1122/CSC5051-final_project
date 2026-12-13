@@ -1,0 +1,4 @@
+﻿arm,repeat,status,requests,best_artifact,total_conflicts,seconds,policy_changes,changed_history_followups
+G1_algorithm,1,complete,8,C8,97,2295.817442700267,0,0
+G2_memory,1,complete,8,C3,119,2007.7952345996164,1,4
+G3_combined,1,complete,8,C5,70,1474.8433003998362,1,4

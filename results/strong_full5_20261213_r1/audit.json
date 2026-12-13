@@ -1,0 +1,48 @@
+{
+  "scope": "Saved public artifact audit only; not candidate reexecution or hidden evaluation",
+  "candidates": [
+    {
+      "candidate": "B0",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    },
+    {
+      "candidate": "previous_G3_C7",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    },
+    {
+      "candidate": "numpy_tabu",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    },
+    {
+      "candidate": "multistart",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    },
+    {
+      "candidate": "ils",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    },
+    {
+      "candidate": "gpx",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    },
+    {
+      "candidate": "portfolio",
+      "records_checked": 5,
+      "failures": 0,
+      "verified": true
+    }
+  ],
+  "verified": true
+}

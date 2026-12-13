@@ -1,5 +1,7 @@
 # 给评估同学：公开联调与最终密封评估
 
+最新增强轮交接与两轮7项统一比较，请使用 [新版评估说明](STRONG_EVALUATOR_HANDOFF.md)。以下保留通用接口和早期fixture联调说明。
+
 ## 你的职责与边界
 
 你负责独立评估，不参与根据隐藏成绩修改算法或选择版本。开发者只使用 `upstream/environment/data/visible.json`。
@@ -28,7 +30,7 @@ bundle/
     methods/main/solver.py
     methods/main/gc_lib.py
   G2_memory_r1/ ...
-  G3_combined_r1/ ...        # 正式方案还会有 r2/r3
+  G3_combined_r1/ ...        # 当前每组仅r1；未来实际执行重复时才增加r2/r3
 ```
 
 唯一参与隐藏求解的接口为：
@@ -117,6 +119,6 @@ python3 -m evaluation.run_bundle \
 ## F. 当前验证状态
 
 - 开发侧三组 fixture 流程已在本地跑通，并有独立审计记录。
-- 官方 Harness SDK 初始化已验证；真实模型调用等待开发者本机配置有效 key。
+- 真实Harness smoke、旧轮全5图及增强轮全5图研究均已完成；只报告公开开发结果，隐藏评估仍未执行。
 - 本机 Docker 被系统策略限制，所以以上 Linux Docker 构建和密封命令尚未实际运行；它们是待你公开联调的接口，不宣称隐藏评估已完成。
 - 不需要把任何 API key、账号凭据或 SSH 私钥发到交接包里。

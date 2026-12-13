@@ -1,0 +1,34 @@
+{
+  "phase": "enhanced shared-plan DeepSeek research; fresh B0/H0; full5 one study per arm; no hidden evaluation",
+  "model": "deepseek-flash",
+  "documented_model_version": "DeepSeek-V4.1-Flash-1017",
+  "reasoning_effort": "low",
+  "max_output_tokens": 32768,
+  "requests_per_arm": 8,
+  "policy_update_after_solver_trials": 3,
+  "history_byte_limit": 3500,
+  "proposal_timeout_seconds": 480,
+  "wall_seconds_per_arm": 7200,
+  "graph_names": [
+    "pub0",
+    "pub1",
+    "pub2",
+    "pub3",
+    "pub4"
+  ],
+  "per_graph_seconds": 45,
+  "repeats": 1,
+  "note": "Start all arms from official B0 and H0 with empty history, not smoke winners. 24 shared proposal slots total: G1 up to 8 solver proposals; G2/G3 up to 7 solver proposals plus 1 policy update each. Failed calls count; policy updates are not free. Equal caps do not imply equal token spend.",
+  "research_brief": "Seek a substantial, transferable algorithm improvement under the SAME 45-second graph cap. Shared external research advice is identical in all arms and is not learned memory. Do not use graph names, precomputed assignments, or per-public-instance seed tables. Avoid simply changing seeds or using more wall time. Rewrite search state in numpy to increase moves/second, then combine well-budgeted search operators. Use degree/color-budget statistics only for general algorithm choices. Keep H0 and arm inheritance rules unchanged.",
+  "algorithm_plan": [
+    "Build a vectorized numpy TabuCol engine: maintain neighbor-color counts and tabu expiration, evaluate admissible recolor deltas over conflicting vertices in batches, aspiration, exact incremental updates, and best-so-far tracking. Compare actual objective, not self-reported scores.",
+    "Explore multiple randomized greedy initializations and independent TabuCol restarts, retaining the best valid coloring. Budget each restart explicitly; retain fast vectorized search if inherited.",
+    "Explore iterated local search: perturb conflicting vertices or color classes when stalled, then tabu-polish; adapt perturbation strength without discarding the best coloring.",
+    "Explore greedy partition crossover (GPX) between locally optimized parents, followed by tabu polishing. Keep a small diverse population, include least-conflict completion for leftover vertices, and cap all phases by a shared deadline.",
+    "Explore PartialCol as a complementary landscape: maintain a proper partial coloring, insert uncolored vertices and eject conflicts, then complete and polish. Never emit missing/out-of-range colors.",
+    "Explore a deadline-aware hybrid portfolio mixing the strongest operators; use structural graph statistics for a general allocation rule, without memorizing visible identifiers.",
+    "Consolidate the most promising general algorithm using selected history and the allowed source parent; fix objective updates, tie handling and stagnation scheduling. G2 must still start from B0.",
+    "Improve the best permitted approach while preserving validity and portable time headroom. Prefer robust structural improvements over seed searching."
+  ],
+  "backend": "harness"
+}

@@ -1,0 +1,47 @@
+{
+  "backend": "harness",
+  "fixture_data": false,
+  "phase": "enhanced shared-plan DeepSeek research; fresh B0/H0; full5 one study per arm; no hidden evaluation",
+  "hidden_evaluated": false,
+  "baseline": {
+    "graphs": 5,
+    "failures": 0,
+    "total_conflicts": 130,
+    "seconds": 193.7693718993105
+  },
+  "runs": [
+    {
+      "arm": "G1_algorithm",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 8,
+      "best_artifact": "C8",
+      "total_conflicts": 97,
+      "seconds": 2295.817442700267,
+      "policy_changes": 0,
+      "changed_history_followups": 0
+    },
+    {
+      "arm": "G2_memory",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 8,
+      "best_artifact": "C3",
+      "total_conflicts": 119,
+      "seconds": 2007.7952345996164,
+      "policy_changes": 1,
+      "changed_history_followups": 4
+    },
+    {
+      "arm": "G3_combined",
+      "repeat": 1,
+      "status": "complete",
+      "requests": 8,
+      "best_artifact": "C5",
+      "total_conflicts": 70,
+      "seconds": 1474.8433003998362,
+      "policy_changes": 1,
+      "changed_history_followups": 4
+    }
+  ]
+}

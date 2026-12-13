@@ -1,0 +1,86 @@
+[
+  {
+    "candidate": "B0",
+    "source_sha256": "dfcdab46230bc9cf03da408d1fd3c354cd789b981c805d6ee0b309284960fa68",
+    "total_conflicts": 129,
+    "failures": 0,
+    "seconds": 164.49979400029406,
+    "pub0": 31,
+    "pub1": 9,
+    "pub2": 21,
+    "pub3": 63,
+    "pub4": 5
+  },
+  {
+    "candidate": "previous_G3_C7",
+    "source_sha256": "8e645a30a04a60c435adff9e231340cb72fb4818c535336cad8a6441a4c3196b",
+    "total_conflicts": 116,
+    "failures": 0,
+    "seconds": 196.9664435996674,
+    "pub0": 17,
+    "pub1": 9,
+    "pub2": 21,
+    "pub3": 63,
+    "pub4": 6
+  },
+  {
+    "candidate": "numpy_tabu",
+    "source_sha256": "9f2e548e87fa4f41aa748ff34571dce583b30f7f36d5e5e06700103bd9bf25ed",
+    "total_conflicts": 89,
+    "failures": 0,
+    "seconds": 197.74054669961333,
+    "pub0": 32,
+    "pub1": 6,
+    "pub2": 10,
+    "pub3": 35,
+    "pub4": 6
+  },
+  {
+    "candidate": "multistart",
+    "source_sha256": "f29a901be1245b3f4075e0fdc1bd1281963c5b25e685df64b5c0cf919727471f",
+    "total_conflicts": 98,
+    "failures": 0,
+    "seconds": 197.5934029999189,
+    "pub0": 1,
+    "pub1": 13,
+    "pub2": 20,
+    "pub3": 56,
+    "pub4": 8
+  },
+  {
+    "candidate": "ils",
+    "source_sha256": "d20bea6b2496ed8f5e3e2555ab6a06787a08bb226ac47b8b4ef93cdebaf5863c",
+    "total_conflicts": 126,
+    "failures": 0,
+    "seconds": 197.7344596995972,
+    "pub0": 32,
+    "pub1": 13,
+    "pub2": 20,
+    "pub3": 53,
+    "pub4": 8
+  },
+  {
+    "candidate": "gpx",
+    "source_sha256": "70074e2e1d56b8df036a704551e06ab46042c414c0381bc6b7509d0d7b38addd",
+    "total_conflicts": 87,
+    "failures": 0,
+    "seconds": 197.74868949968368,
+    "pub0": 13,
+    "pub1": 11,
+    "pub2": 13,
+    "pub3": 45,
+    "pub4": 5
+  },
+  {
+    "candidate": "portfolio",
+    "source_sha256": "21dac514a6c61c31f940b122d6d4561b65385597f82453f22e20fc172c883886",
+    "total_conflicts": 94,
+    "failures": 0,
+    "seconds": 197.7234023003839,
+    "pub0": 7,
+    "pub1": 11,
+    "pub2": 13,
+    "pub3": 56,
+    "pub4": 7
+  }
+]

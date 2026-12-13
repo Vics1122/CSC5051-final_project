@@ -81,6 +81,16 @@ class ResearchChecks(unittest.TestCase):
         x=self.context('G3_combined');x['counterfactual_H0_history']=[{'secret_audit_only':True}]
         self.assertNotIn('secret_audit_only',prompt('solver',x))
 
+    def test_strong_plan_is_shared_without_changing_arm_boundaries(self):
+        self.protocol.update(research_brief='public algorithm redesign',algorithm_plan=['numpy','gpx'])
+        contexts=[self.context(arm) for arm in ['G1_algorithm','G2_memory','G3_combined']]
+        self.assertTrue(all(c['shared_trial_focus']=='gpx' for c in contexts))
+        self.assertTrue(all(c['research_brief']=='public algorithm redesign' for c in contexts))
+        self.assertEqual(contexts[1]['source'],'baseline code')
+        self.assertNotIn('best code',prompt('solver',contexts[1]))
+        self.assertIn('Substantial algorithm redesign is allowed',prompt('solver',contexts[0]))
+        self.assertNotIn('Make one small, concrete change',prompt('solver',contexts[0]))
+
     def test_harness_reports_underlying_turn_error(self):
         from research.harness_worker import error_message
         event={'events':[{'data':{'reason':{'kind':'error','error':{'message':'registry unavailable'}}}}]}

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "winner": {
+    "candidate": "gpx",
+    "source_sha256": "70074e2e1d56b8df036a704551e06ab46042c414c0381bc6b7509d0d7b38addd",
+    "total_conflicts": 87,
+    "failures": 0,
+    "seconds": 197.74868949968368,
+    "pub0": 13,
+    "pub1": 11,
+    "pub2": 13,
+    "pub3": 45,
+    "pub4": 5
+  },
+  "scope": "Public development selection only. Original three arms and exports are unchanged."
+}

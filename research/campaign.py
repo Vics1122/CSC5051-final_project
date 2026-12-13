@@ -20,13 +20,20 @@ ARMS = ['G1_algorithm', 'G2_memory', 'G3_combined']
 def build_context(arm, best_source, base_source, baseline, best_summary, history, policy, protocol):
     source = base_source if arm == 'G2_memory' else best_source
     active = H0 if arm == 'G1_algorithm' else policy
-    return {'arm': arm, 'source_parent': 'B0' if arm == 'G2_memory' else 'incumbent',
+    context = {'arm': arm, 'source_parent': 'B0' if arm == 'G2_memory' else 'incumbent',
             'source_sha256': digest(source), 'source': source, 'baseline': baseline,
             # G2 receives baseline score and history but no selected candidate code or best-candidate feedback.
             'source_feedback': baseline if arm == 'G2_memory' else best_summary,
             'memory_policy': active, 'memory_policy_sha256': digest(active),
             'history': select(history, active, protocol['history_byte_limit']),
             'counterfactual_H0_history': select(history, H0, protocol['history_byte_limit'])}
+    if protocol.get('research_brief'):
+        context['research_brief'] = protocol['research_brief']
+        context['solver_trial'] = len(history) + 1
+        plan = protocol.get('algorithm_plan', [])
+        if plan:
+            context['shared_trial_focus'] = plan[min(len(history), len(plan)-1)]
+    return context
 
 
 def prompt(kind, context):
@@ -47,6 +54,13 @@ def prompt(kind, context):
         'including hypothesis,category,delta_conflicts. Max 3 records and 3500 bytes are fixed outside the policy. '
         'No executable templates or tools. Lower conflicts is better; negative delta_conflicts means improvement. '
     )
+    if kind == 'solver' and context.get('research_brief'):
+        instruction = instruction.replace(
+            'Make one small, concrete change for this trial; do not attempt an exhaustive redesign or solve the research problem in one response. ',
+            'Substantial algorithm redesign is allowed. Follow the shared trial focus, use actual '
+            'numpy vectorization rather than seed-only tuning, and keep a best-so-far valid coloring. '
+            'Implement all helpers in this single source. Reserve at least 4 seconds of headroom '
+            'within the 45-second cap, including initialization; do not spawn processes. ')
     # The counterfactual is audit-only and is not supplied to model.
     supplied = {k: v for k, v in context.items() if k != 'counterfactual_H0_history'}
     return instruction + '\nCONTEXT:\n' + json.dumps(supplied, ensure_ascii=False, indent=2)

@@ -1,5 +1,5 @@
 param(
-    [ValidateSet('smoke', 'full5')]
+    [ValidateSet('smoke', 'full5', 'strong')]
     [string]$Mode = 'smoke'
 )
 $ErrorActionPreference = 'Stop'
@@ -10,7 +10,7 @@ if (-not (Test-Path -LiteralPath $a5Python)) {
 }
 $a5Protocol = 'research/protocol.' + $Mode + '.json'
 $a5Plan = Get-Content -LiteralPath (Join-Path $PSScriptRoot $a5Protocol) -Raw | ConvertFrom-Json
-if ($Mode -eq 'full5') {
+if ($Mode -in @('full5', 'strong')) {
     if ($a5Plan.repeats -ne 1 -or $a5Plan.requests_per_arm -ne 8 -or
         (($a5Plan.graph_names -join ',') -ne 'pub0,pub1,pub2,pub3,pub4') -or
         $a5Plan.reasoning_effort -ne 'low' -or $a5Plan.max_output_tokens -ne 32768) {

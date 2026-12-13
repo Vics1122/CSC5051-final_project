@@ -1,0 +1,57 @@
+{
+  "archive": "strong_20261212T162922448Z_evaluator.zip",
+  "sha256": "a2f098c849651ef8fbcf95850838d01265d8dabe62822beff0e0b9e84589612e",
+  "bytes": 1065874,
+  "strong_campaign": "deepseek_strong_20261212T162922448Z",
+  "original_campaign": "deepseek_full5_20261212T123746851Z",
+  "task_revision": "9139a8a6076b5681debb95b75c30c665c4f09cd4",
+  "strong_entries": [
+    {
+      "name": "B0",
+      "frozen_manifest_sha256": "2446493bca56c23bcb77ba390fcd723c95cfab02131aaf8d6a54eb695f7680e1"
+    },
+    {
+      "name": "G1_algorithm_r1",
+      "frozen_manifest_sha256": "4424f6eb7123f2ce829d6012c9da6747fc11b75d23e2fdad41e6dfee9187023f"
+    },
+    {
+      "name": "G2_memory_r1",
+      "frozen_manifest_sha256": "9c6fdf5b79c3d7a081638494e436787b06b267e83579e22c756cd2811d4f0da3"
+    },
+    {
+      "name": "G3_combined_r1",
+      "frozen_manifest_sha256": "8f1b755040aed860b700c1b74d139165b3d121cf6835cb886560a87b177a96dc"
+    }
+  ],
+  "comparison_entries": [
+    {
+      "name": "B0",
+      "frozen_manifest_sha256": "2446493bca56c23bcb77ba390fcd723c95cfab02131aaf8d6a54eb695f7680e1"
+    },
+    {
+      "name": "G1_algorithm_original_r1",
+      "frozen_manifest_sha256": "13ac64b1017ecf14d37336914e36078b93dd0ab335d5fb96f7a7c746979fda68"
+    },
+    {
+      "name": "G2_memory_original_r1",
+      "frozen_manifest_sha256": "8e91a59d8a5b19382958a32e6b24353d74ec985cef7ad02c918de03cb2a17fc9"
+    },
+    {
+      "name": "G3_combined_original_r1",
+      "frozen_manifest_sha256": "6fa2dfe44ae0cdcd738a922989853efeeb30cbfdc0fee700cda7f182804d54cf"
+    },
+    {
+      "name": "G1_algorithm_strong_r1",
+      "frozen_manifest_sha256": "4424f6eb7123f2ce829d6012c9da6747fc11b75d23e2fdad41e6dfee9187023f"
+    },
+    {
+      "name": "G2_memory_strong_r1",
+      "frozen_manifest_sha256": "9c6fdf5b79c3d7a081638494e436787b06b267e83579e22c756cd2811d4f0da3"
+    },
+    {
+      "name": "G3_combined_strong_r1",
+      "frozen_manifest_sha256": "8f1b755040aed860b700c1b74d139165b3d121cf6835cb886560a87b177a96dc"
+    }
+  ],
+  "scope": "Archive separately shared; no credentials, raw sessions or hidden assets; hidden evaluation not executed"
+}
