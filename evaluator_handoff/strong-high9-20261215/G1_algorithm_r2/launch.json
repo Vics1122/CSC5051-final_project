@@ -1,0 +1,13 @@
+{
+  "name": "G1_algorithm_r2",
+  "frozen_manifest_sha256": "16e42e53b8de9c32c9eb594b82985a1878438d1d25561fa9c7886ee1fdc1328e",
+  "verifier_image_id": "sha256:170243f776625d30e1140299ba2a020c03a2edcca9bf488634fc4b19b30515c9",
+  "cpus": 2,
+  "memory_gib": 12,
+  "pids_limit": 128,
+  "network": "none",
+  "methods_read_only": true,
+  "per_instance_limit_seconds": 45,
+  "native_guard": "enforce",
+  "evaluation_entrypoint": "/tests/test.sh"
+}

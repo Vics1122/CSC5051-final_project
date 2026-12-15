@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "evaluation_finished_at": "2026-12-15T22:16:03+08:00",
+  "environment": {
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "os": "linux",
+    "architecture": "x86_64",
+    "cpu_model": "AMD Ryzen 7 8845H",
+    "engine_cpus": 16,
+    "engine_memory_bytes": 16395395072,
+    "docker_engine": "29.10.1",
+    "verifier_image_id": "sha256:170243f776625d30e1140299ba2a020c03a2edcca9bf488634fc4b19b30515c9",
+    "public_image_id": "sha256:ecacdc892bf4e02f2a2b0ec37f1e244201ce6b411a645fcb45539b31d3ec81ae"
+  },
+  "protocol": {
+    "task_revision": "9139a8a6076b5681debb95b75c30c665c4f09cd4",
+    "package_sha256": "ac5252082283083f94a460ca5b30923d74da1c0fce142d9261504ca6eb2552b7",
+    "provider": "Bailian Beijing",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "effort": "high",
+    "max_output_tokens": 65536,
+    "slots_per_research_run": 8,
+    "request_slots": 64,
+    "completed_requests": 63,
+    "transport_failed_requests": 1,
+    "usage_and_actual_billing": null,
+    "failed_slot": "G3 r1 request 2; counted against budget, not retried; resumed at request 3."
+  },
+  "policy": {
+    "cpus": 2,
+    "memory_gib": 12,
+    "pids_limit": 128,
+    "network": "none",
+    "methods_read_only": true,
+    "per_instance_limit_seconds": 45,
+    "native_guard": "enforce",
+    "evaluation_entrypoint": "/tests/test.sh"
+  },
+  "rows": [
+    {
+      "name": "B0",
+      "frozen_manifest_sha256": "2446493bca56c23bcb77ba390fcd723c95cfab02131aaf8d6a54eb695f7680e1",
+      "official_reward": 0,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 167,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 137.392,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 129,
+        "container_wall_seconds": 95.936
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G0_baseline_reset_r1",
+      "frozen_manifest_sha256": "929dcb9501008c0eeafc978059f03329a213379bb8dcd55cb1114d7a7e96ea48",
+      "official_reward": 0.340219,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 106,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 282.074,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 105,
+        "container_wall_seconds": 200.377
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G0_baseline_reset_r2",
+      "frozen_manifest_sha256": "e27d559d56cc08acd121c748cd8a8ac7859a3ab38a19db08de7b9e827f03a91b",
+      "official_reward": 0.494451,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 56,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 283.861,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 88,
+        "container_wall_seconds": 202.415
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G1_algorithm_r1",
+      "frozen_manifest_sha256": "89b5d63bc087a2e8960d8a66206f9431a60110d0f33fb31ce2a301880420be70",
+      "official_reward": 0.480251,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 59,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 248.698,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 73,
+        "container_wall_seconds": 164.827
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G1_algorithm_r2",
+      "frozen_manifest_sha256": "16e42e53b8de9c32c9eb594b82985a1878438d1d25561fa9c7886ee1fdc1328e",
+      "official_reward": 0.22885,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 111,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 287.104,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 82,
+        "container_wall_seconds": 204.757
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G2_memory_r1",
+      "frozen_manifest_sha256": "e49657f0990d8786360a9534ec94e7f09598f7c8a9b5e6d53c24466a883e8316",
+      "official_reward": 0.381343,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 80,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 286.874,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 50,
+        "container_wall_seconds": 204.698
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G2_memory_r2",
+      "frozen_manifest_sha256": "2250660ca40a2c29be1c7c4c1e3b0e344b6ffe17b62b6f2bb5cb3ba44fd26fbb",
+      "official_reward": 0.287358,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 121,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 234.883,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 87,
+        "container_wall_seconds": 158.098
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G3_combined_r1",
+      "frozen_manifest_sha256": "06a1f2c4a7c0b07d560701ce8cc34a9b3ff337aaeba4f07e862194ef56b3d251",
+      "official_reward": 0.184537,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 126,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 289.82,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 110,
+        "container_wall_seconds": 206.775
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    },
+    {
+      "name": "G3_combined_r2",
+      "frozen_manifest_sha256": "85801f1d82f43b527b4542fb662bedcd4a0c13ae140602c57e85997d9d5e694b",
+      "official_reward": 0.451066,
+      "valid_instances": 7,
+      "total_instances": 7,
+      "total_conflicts": 69,
+      "invalid_or_timed_out": 0,
+      "verifier_errors": 0,
+      "docker_exit_code": 0,
+      "container_wall_seconds": 286.197,
+      "public": {
+        "solved": 5,
+        "total": 5,
+        "conflicts": 73,
+        "container_wall_seconds": 204.078
+      },
+      "native_guard": {
+        "mode": "enforce",
+        "invalidated": false,
+        "violations": 0,
+        "blocked": 0,
+        "errors": 0,
+        "static_findings": 0
+      }
+    }
+  ],
+  "groups": [
+    {
+      "group": "G0",
+      "n": 2,
+      "reward_mean": 0.417335,
+      "reward_sample_sd": 0.10905849307596358,
+      "conflicts_mean": 81,
+      "conflicts_sample_sd": 35.35533905932737
+    },
+    {
+      "group": "G1",
+      "n": 2,
+      "reward_mean": 0.3545505,
+      "reward_sample_sd": 0.1777673518970792,
+      "conflicts_mean": 85,
+      "conflicts_sample_sd": 36.76955262170047
+    },
+    {
+      "group": "G2",
+      "n": 2,
+      "reward_mean": 0.3343505,
+      "reward_sample_sd": 0.06645743082981766,
+      "conflicts_mean": 100.5,
+      "conflicts_sample_sd": 28.991378028648448
+    },
+    {
+      "group": "G3",
+      "n": 2,
+      "reward_mean": 0.3178015,
+      "reward_sample_sd": 0.1884644632828693,
+      "conflicts_mean": 97.5,
+      "conflicts_sample_sd": 40.30508652763321
+    }
+  ]
+}

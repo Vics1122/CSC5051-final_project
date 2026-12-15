@@ -1,0 +1,13 @@
+{
+  "name": "G3_combined_r1",
+  "frozen_manifest_sha256": "06a1f2c4a7c0b07d560701ce8cc34a9b3ff337aaeba4f07e862194ef56b3d251",
+  "verifier_image_id": "sha256:170243f776625d30e1140299ba2a020c03a2edcca9bf488634fc4b19b30515c9",
+  "cpus": 2,
+  "memory_gib": 12,
+  "pids_limit": 128,
+  "network": "none",
+  "methods_read_only": true,
+  "per_instance_limit_seconds": 45,
+  "native_guard": "enforce",
+  "evaluation_entrypoint": "/tests/test.sh"
+}

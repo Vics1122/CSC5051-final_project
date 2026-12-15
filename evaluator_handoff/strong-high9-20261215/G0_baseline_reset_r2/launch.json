@@ -1,0 +1,13 @@
+{
+  "name": "G0_baseline_reset_r2",
+  "frozen_manifest_sha256": "e27d559d56cc08acd121c748cd8a8ac7859a3ab38a19db08de7b9e827f03a91b",
+  "verifier_image_id": "sha256:170243f776625d30e1140299ba2a020c03a2edcca9bf488634fc4b19b30515c9",
+  "cpus": 2,
+  "memory_gib": 12,
+  "pids_limit": 128,
+  "network": "none",
+  "methods_read_only": true,
+  "per_instance_limit_seconds": 45,
+  "native_guard": "enforce",
+  "evaluation_entrypoint": "/tests/test.sh"
+}
