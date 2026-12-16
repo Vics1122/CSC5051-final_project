@@ -1,0 +1,46 @@
+{
+  "status": "unverified",
+  "actual_cost": null,
+  "actual_currency": null,
+  "checks_performed": [
+    "Searched workspace for invoice/billing/expense/账单 exports; no bill evidence found",
+    "No connected Aliyun/DeepSeek billing tool available",
+    "Inspected saved root response usage, metadata and attempt records; failed high request has no returned usage"
+  ],
+  "not_performed": [
+    "No account login, no billing API request, no balance query, no full bill accessed"
+  ],
+  "failed_request": {
+    "round": "strong_high_65536",
+    "study_phase": "completed_with_explicit_continuation",
+    "source_campaign": "bailian_1017_strong_high8_64k_20261215T031723039Z_continue_20261215T061320360444Z",
+    "study": "G3_combined_r1",
+    "display_group": "G3_strong",
+    "repeat": 1,
+    "slot": 2,
+    "kind": "solver",
+    "provider": "Aliyun Bailian Beijing",
+    "api_model_id": "deepseek-v4.1-flash-1017",
+    "reasoning_effort": "high",
+    "max_output_tokens": 65536,
+    "start_utc": "2026-12-15T05:34:48.768000+00:00",
+    "start_beijing": "2026-12-15T13:34:48.768000+08:00",
+    "finish_utc": null,
+    "model_status": "failed",
+    "finish_reason": "error",
+    "candidate_status": "backend_failed",
+    "harness_wall_seconds": 221.16203120024875,
+    "usage": null,
+    "usage_status": "unverified_missing_usage_after_transport_error",
+    "tariff_period": "peak",
+    "estimated_cost_cny": null,
+    "actual_cost": null,
+    "actual_currency": null,
+    "actual_cost_status": "unverified_no_account_bill",
+    "provider_billing_request_id": null,
+    "response_sha256": "1a3535dd660103782dc642296731946a2e7bb226096e0c332296a8e497ff454f",
+    "metadata_sha256": "5b496b720228ad789f5aede2d1e4ab58a23c5b973897373a73a52cf74fe8b183"
+  },
+  "failed_request_charge_status": "unverified; may have been charged; not assumed free",
+  "minimal_future_reconciliation": "Match provider, model, Beijing timestamp and billing request ID if available. Provide only a redacted amount/currency and relevant usage, never keys or a full account bill."
+}

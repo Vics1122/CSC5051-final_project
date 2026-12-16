@@ -129,3 +129,7 @@ Windows使用项目内Node 24.24.0 + 官方npm Harness 0.2.3-alpha.3，以避免
 
 不上传：凭据、隐藏文件（仅安全的`.gitignore`例外）、虚拟环境、Node依赖、原始会话/提示词/日志、私有评估数据、参考解、完整运行目录和旧交接压缩包。
 这是一份经过筛选的公开发布副本；原始开发机的完整记录仍在本地保留。
+
+## Strong low 与 high 用量费用对照
+
+[脱敏用量汇总与口径说明](results/strong_low_vs_high_usage_20261215/usage_summary.md) · [逐研究 CSV](results/strong_low_vs_high_usage_20261215/usage_summary.csv) · [usage_summary.json](results/strong_low_vs_high_usage_20261215/usage_summary.json)。包括实际完成的16次strong研究（low初始3次及补充5次、high 8次）；排除smoke、连接验证与Docker评估。费用为公开价估算，实付未核实；high G3 r1传输失败的缺失用量与扣费保留未知，不填0。

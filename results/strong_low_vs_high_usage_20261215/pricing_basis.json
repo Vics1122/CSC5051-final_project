@@ -1,0 +1,39 @@
+{
+  "retrieved_local_date": "2026-12-15",
+  "currency": "CNY",
+  "unit": "per 1000000 tokens",
+  "rates": {
+    "off_peak": {
+      "input_tokens": "1",
+      "cache_read_tokens": "0.02",
+      "output_tokens": "4"
+    },
+    "peak": {
+      "input_tokens": "2",
+      "cache_read_tokens": "0.04",
+      "output_tokens": "8"
+    }
+  },
+  "sources": [
+    {
+      "provider": "DeepSeek official API",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "schedule": "Beijing weekdays 09:00-12:00 and 14:00-18:00 peak, excluding public holidays; weekends and other hours off-peak",
+      "observed_application": "All included low calls were weekends or weekday evenings; off-peak applied"
+    },
+    {
+      "provider": "Aliyun Bailian Beijing",
+      "url": "https://help.aliyun.cn/zh/model-studio/deepseek-v4-1-flash",
+      "schedule": "Beijing 22:00-08:00 off-peak; 08:00-22:00 peak",
+      "observed_application": "All 63 metered high calls were daytime; peak applied"
+    }
+  ],
+  "formula": "uncached_input*input_rate/1e6 + cache_read*cache_read_rate/1e6 + output*output_rate/1e6",
+  "thinking_rule": "Output already includes reasoning. Do not add reasoning tokens again.",
+  "status": "Published-list-price estimate for known usage, not a paid bill or a verified historical contractual rate",
+  "limitations": [
+    "Account discounts, free quotas, credits, taxes, payment currency and request rounding were not verified.",
+    "Current official DeepSeek pricing page labels 1214; its tariff is used only as an explicit price estimate, not as evidence that historical requests changed model version.",
+    "No request crosses a published tariff window. Missing usage is not estimated as zero."
+  ]
+}
