@@ -1,0 +1,36 @@
+{
+  "frozen_low_source_sha256": {
+    "B0": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "dfcdab46230bc9cf03da408d1fd3c354cd789b981c805d6ee0b309284960fa68"
+    },
+    "G1_algorithm_original_r1": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "99329bf7b00cffa5963d2e27321f58a04e9748b994e316a534aa934183af730f"
+    },
+    "G1_algorithm_strong_r1": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "9d42d0721b620bf96b49c6783746aae16d2b048b3940072a237e83c427481c82"
+    },
+    "G2_memory_original_r1": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "5660850197c64b2227670d670314cf5f845e0e17781dcb5e36ec4e70963dc727"
+    },
+    "G2_memory_strong_r1": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "6af6d855fcecb303cf712482eb0c74b98b344cddf3fdac784c7ad435a954289a"
+    },
+    "G3_combined_original_r1": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "8e645a30a04a60c435adff9e231340cb72fb4818c535336cad8a6441a4c3196b"
+    },
+    "G3_combined_strong_r1": {
+      "methods/main/gc_lib.py": "ea8226918c7cb15f8b365a244b882bc35f2b2fd332e16f439e79fa000a587b58",
+      "methods/main/solver.py": "b9227b8008f94e2c79310e142dc4bbb633cb4f14467f6d34b9026964602c31a2"
+    }
+  },
+  "probe_sha256": "b9db9315ca2f50f41afb83a0326c32dfee6265e98b005afcb4c7dc9e009a1cf0",
+  "original_image_id": "sha256:ecacdc892bf4e02f2a2b0ec37f1e244201ce6b411a645fcb45539b31d3ec81ae",
+  "overlap_check": "PASS: final graphs were screened against historical public, sealed and old external inputs; neither private graph properties nor rejected candidate identities are released.",
+  "original_normalized_input_sha256": "9e01e6d3bf63a4606cfa48e11a4ad3f6a31d9314b58172471acb92180b1553cd"
+}

@@ -1,0 +1,169 @@
+﻿method,seed_offset,name,family,status,conflicts,seconds
+B0,0,DSJC125.5,Random,ok,0,2.745
+B0,0,DSJC250.9,Random,ok,0,24.917
+B0,0,flat300_26_0,Flat,ok,0,14.323
+B0,0,flat1000_50_0,Flat,ok,1202,40.193
+B0,0,le450_15a,Leighton,ok,0,1.314
+B0,0,le450_25b,Leighton,ok,0,0.005
+B0,0,DSJR500.1,Geometric / spatial,ok,1,40.002
+B0,0,miles1000,Geometric / spatial,ok,0,0.006
+B0,0,fpsol2.i.2,Register allocation,ok,0,0.005
+B0,0,inithx.i.2,Register allocation,ok,0,0.01
+B0,0,queen11_11,Structured,ok,6,40.001
+B0,0,myciel7,Structured,ok,0,0.001
+G1_algorithm_original_r1,0,DSJC125.5,Random,ok,0,4.222
+G1_algorithm_original_r1,0,DSJC250.9,Random,ok,0,28.194
+G1_algorithm_original_r1,0,flat300_26_0,Flat,ok,0,6.817
+G1_algorithm_original_r1,0,flat1000_50_0,Flat,ok,1171,43.166
+G1_algorithm_original_r1,0,le450_15a,Leighton,ok,0,20.706
+G1_algorithm_original_r1,0,le450_25b,Leighton,ok,0,0.006
+G1_algorithm_original_r1,0,DSJR500.1,Geometric / spatial,ok,1,43.002
+G1_algorithm_original_r1,0,miles1000,Geometric / spatial,ok,0,0.005
+G1_algorithm_original_r1,0,fpsol2.i.2,Register allocation,ok,0,0.005
+G1_algorithm_original_r1,0,inithx.i.2,Register allocation,ok,0,0.008
+G1_algorithm_original_r1,0,queen11_11,Structured,ok,7,43.001
+G1_algorithm_original_r1,0,myciel7,Structured,ok,0,0.002
+G2_memory_original_r1,0,DSJC125.5,Random,ok,0,2.864
+G2_memory_original_r1,0,DSJC250.9,Random,ok,0,25.449
+G2_memory_original_r1,0,flat300_26_0,Flat,ok,0,14.658
+G2_memory_original_r1,0,flat1000_50_0,Flat,ok,1202,44.182
+G2_memory_original_r1,0,le450_15a,Leighton,ok,0,1.33
+G2_memory_original_r1,0,le450_25b,Leighton,ok,0,0.007
+G2_memory_original_r1,0,DSJR500.1,Geometric / spatial,ok,1,44.002
+G2_memory_original_r1,0,miles1000,Geometric / spatial,ok,0,0.006
+G2_memory_original_r1,0,fpsol2.i.2,Register allocation,ok,0,0.006
+G2_memory_original_r1,0,inithx.i.2,Register allocation,ok,0,0.009
+G2_memory_original_r1,0,queen11_11,Structured,ok,6,44.001
+G2_memory_original_r1,0,myciel7,Structured,ok,0,0.002
+G3_combined_original_r1,0,DSJC125.5,Random,ok,0,2.853
+G3_combined_original_r1,0,DSJC250.9,Random,ok,0,25.302
+G3_combined_original_r1,0,flat300_26_0,Flat,ok,0,14.424
+G3_combined_original_r1,0,flat1000_50_0,Flat,ok,1202,44.272
+G3_combined_original_r1,0,le450_15a,Leighton,ok,0,1.254
+G3_combined_original_r1,0,le450_25b,Leighton,ok,0,0.006
+G3_combined_original_r1,0,DSJR500.1,Geometric / spatial,ok,1,44.003
+G3_combined_original_r1,0,miles1000,Geometric / spatial,ok,0,0.006
+G3_combined_original_r1,0,fpsol2.i.2,Register allocation,ok,0,0.006
+G3_combined_original_r1,0,inithx.i.2,Register allocation,ok,0,0.009
+G3_combined_original_r1,0,queen11_11,Structured,ok,6,44.002
+G3_combined_original_r1,0,myciel7,Structured,ok,0,0.002
+G1_algorithm_strong_r1,0,DSJC125.5,Random,ok,0,5.936
+G1_algorithm_strong_r1,0,DSJC250.9,Random,ok,0,26.355
+G1_algorithm_strong_r1,0,flat300_26_0,Flat,ok,0,13.194
+G1_algorithm_strong_r1,0,flat1000_50_0,Flat,ok,1065,38.908
+G1_algorithm_strong_r1,0,le450_15a,Leighton,ok,0,0.926
+G1_algorithm_strong_r1,0,le450_25b,Leighton,ok,0,0.056
+G1_algorithm_strong_r1,0,DSJR500.1,Geometric / spatial,ok,0,5.977
+G1_algorithm_strong_r1,0,miles1000,Geometric / spatial,ok,0,0.016
+G1_algorithm_strong_r1,0,fpsol2.i.2,Register allocation,ok,0,0.051
+G1_algorithm_strong_r1,0,inithx.i.2,Register allocation,ok,0,0.087
+G1_algorithm_strong_r1,0,queen11_11,Structured,ok,9,38.9
+G1_algorithm_strong_r1,0,myciel7,Structured,ok,0,0.014
+G2_memory_strong_r1,0,DSJC125.5,Random,ok,1,41.0
+G2_memory_strong_r1,0,DSJC250.9,Random,ok,2,41.001
+G2_memory_strong_r1,0,flat300_26_0,Flat,ok,65,41.001
+G2_memory_strong_r1,0,flat1000_50_0,Flat,ok,1093,41.004
+G2_memory_strong_r1,0,le450_15a,Leighton,ok,0,15.823
+G2_memory_strong_r1,0,le450_25b,Leighton,ok,0,0.023
+G2_memory_strong_r1,0,DSJR500.1,Geometric / spatial,ok,0,0.028
+G2_memory_strong_r1,0,miles1000,Geometric / spatial,ok,0,0.076
+G2_memory_strong_r1,0,fpsol2.i.2,Register allocation,ok,0,0.02
+G2_memory_strong_r1,0,inithx.i.2,Register allocation,ok,0,0.025
+G2_memory_strong_r1,0,queen11_11,Structured,ok,8,41.001
+G2_memory_strong_r1,0,myciel7,Structured,ok,0,0.016
+G3_combined_strong_r1,0,DSJC125.5,Random,ok,0,13.928
+G3_combined_strong_r1,0,DSJC250.9,Random,ok,0,11.669
+G3_combined_strong_r1,0,flat300_26_0,Flat,ok,0,16.52
+G3_combined_strong_r1,0,flat1000_50_0,Flat,ok,1047,40.927
+G3_combined_strong_r1,0,le450_15a,Leighton,ok,0,1.495
+G3_combined_strong_r1,0,le450_25b,Leighton,ok,0,0.029
+G3_combined_strong_r1,0,DSJR500.1,Geometric / spatial,ok,0,4.025
+G3_combined_strong_r1,0,miles1000,Geometric / spatial,ok,0,0.072
+G3_combined_strong_r1,0,fpsol2.i.2,Register allocation,ok,0,6.019
+G3_combined_strong_r1,0,inithx.i.2,Register allocation,ok,0,6.023
+G3_combined_strong_r1,0,queen11_11,Structured,ok,8,40.85
+G3_combined_strong_r1,0,myciel7,Structured,ok,0,0.02
+B0,1009,DSJC125.5,Random,ok,0,4.643
+B0,1009,DSJC250.9,Random,ok,1,40.009
+B0,1009,flat300_26_0,Flat,ok,0,35.326
+B0,1009,flat1000_50_0,Flat,ok,1191,40.162
+B0,1009,le450_15a,Leighton,ok,16,40.003
+B0,1009,le450_25b,Leighton,ok,0,0.006
+B0,1009,DSJR500.1,Geometric / spatial,ok,1,40.002
+B0,1009,miles1000,Geometric / spatial,ok,0,0.002
+B0,1009,fpsol2.i.2,Register allocation,ok,0,0.005
+B0,1009,inithx.i.2,Register allocation,ok,0,0.008
+B0,1009,queen11_11,Structured,ok,7,40.001
+B0,1009,myciel7,Structured,ok,0,0.001
+G1_algorithm_original_r1,1009,DSJC125.5,Random,ok,0,1.628
+G1_algorithm_original_r1,1009,DSJC250.9,Random,ok,0,27.553
+G1_algorithm_original_r1,1009,flat300_26_0,Flat,ok,0,25.995
+G1_algorithm_original_r1,1009,flat1000_50_0,Flat,ok,1183,43.165
+G1_algorithm_original_r1,1009,le450_15a,Leighton,ok,14,43.003
+G1_algorithm_original_r1,1009,le450_25b,Leighton,ok,0,0.006
+G1_algorithm_original_r1,1009,DSJR500.1,Geometric / spatial,ok,1,43.002
+G1_algorithm_original_r1,1009,miles1000,Geometric / spatial,ok,0,0.002
+G1_algorithm_original_r1,1009,fpsol2.i.2,Register allocation,ok,0,0.005
+G1_algorithm_original_r1,1009,inithx.i.2,Register allocation,ok,0,0.009
+G1_algorithm_original_r1,1009,queen11_11,Structured,ok,6,43.001
+G1_algorithm_original_r1,1009,myciel7,Structured,ok,0,0.001
+G2_memory_original_r1,1009,DSJC125.5,Random,ok,0,4.532
+G2_memory_original_r1,1009,DSJC250.9,Random,ok,1,44.012
+G2_memory_original_r1,1009,flat300_26_0,Flat,ok,0,35.715
+G2_memory_original_r1,1009,flat1000_50_0,Flat,ok,1191,44.17
+G2_memory_original_r1,1009,le450_15a,Leighton,ok,5,44.004
+G2_memory_original_r1,1009,le450_25b,Leighton,ok,0,0.006
+G2_memory_original_r1,1009,DSJR500.1,Geometric / spatial,ok,1,44.002
+G2_memory_original_r1,1009,miles1000,Geometric / spatial,ok,0,0.002
+G2_memory_original_r1,1009,fpsol2.i.2,Register allocation,ok,0,0.006
+G2_memory_original_r1,1009,inithx.i.2,Register allocation,ok,0,0.009
+G2_memory_original_r1,1009,queen11_11,Structured,ok,7,44.001
+G2_memory_original_r1,1009,myciel7,Structured,ok,0,0.001
+G3_combined_original_r1,1009,DSJC125.5,Random,ok,0,4.627
+G3_combined_original_r1,1009,DSJC250.9,Random,ok,1,44.016
+G3_combined_original_r1,1009,flat300_26_0,Flat,ok,0,34.9
+G3_combined_original_r1,1009,flat1000_50_0,Flat,ok,1191,44.21
+G3_combined_original_r1,1009,le450_15a,Leighton,ok,13,44.006
+G3_combined_original_r1,1009,le450_25b,Leighton,ok,0,0.007
+G3_combined_original_r1,1009,DSJR500.1,Geometric / spatial,ok,1,44.003
+G3_combined_original_r1,1009,miles1000,Geometric / spatial,ok,0,0.003
+G3_combined_original_r1,1009,fpsol2.i.2,Register allocation,ok,0,0.008
+G3_combined_original_r1,1009,inithx.i.2,Register allocation,ok,0,0.01
+G3_combined_original_r1,1009,queen11_11,Structured,ok,7,44.001
+G3_combined_original_r1,1009,myciel7,Structured,ok,0,0.002
+G1_algorithm_strong_r1,1009,DSJC125.5,Random,ok,0,5.861
+G1_algorithm_strong_r1,1009,DSJC250.9,Random,ok,0,0.766
+G1_algorithm_strong_r1,1009,flat300_26_0,Flat,ok,0,37.933
+G1_algorithm_strong_r1,1009,flat1000_50_0,Flat,ok,1072,38.905
+G1_algorithm_strong_r1,1009,le450_15a,Leighton,ok,0,1.597
+G1_algorithm_strong_r1,1009,le450_25b,Leighton,ok,0,0.049
+G1_algorithm_strong_r1,1009,DSJR500.1,Geometric / spatial,ok,0,0.181
+G1_algorithm_strong_r1,1009,miles1000,Geometric / spatial,ok,0,0.011
+G1_algorithm_strong_r1,1009,fpsol2.i.2,Register allocation,ok,0,0.051
+G1_algorithm_strong_r1,1009,inithx.i.2,Register allocation,ok,0,0.093
+G1_algorithm_strong_r1,1009,queen11_11,Structured,ok,9,38.9
+G1_algorithm_strong_r1,1009,myciel7,Structured,ok,0,0.015
+G2_memory_strong_r1,1009,DSJC125.5,Random,ok,0,3.768
+G2_memory_strong_r1,1009,DSJC250.9,Random,ok,0,1.198
+G2_memory_strong_r1,1009,flat300_26_0,Flat,ok,71,41.0
+G2_memory_strong_r1,1009,flat1000_50_0,Flat,ok,1152,41.006
+G2_memory_strong_r1,1009,le450_15a,Leighton,ok,1,41.0
+G2_memory_strong_r1,1009,le450_25b,Leighton,ok,0,0.021
+G2_memory_strong_r1,1009,DSJR500.1,Geometric / spatial,ok,0,0.021
+G2_memory_strong_r1,1009,miles1000,Geometric / spatial,ok,0,0.438
+G2_memory_strong_r1,1009,fpsol2.i.2,Register allocation,ok,0,0.055
+G2_memory_strong_r1,1009,inithx.i.2,Register allocation,ok,0,0.025
+G2_memory_strong_r1,1009,queen11_11,Structured,ok,7,41.001
+G2_memory_strong_r1,1009,myciel7,Structured,ok,0,0.013
+G3_combined_strong_r1,1009,DSJC125.5,Random,ok,0,1.601
+G3_combined_strong_r1,1009,DSJC250.9,Random,ok,0,16.152
+G3_combined_strong_r1,1009,flat300_26_0,Flat,ok,0,27.036
+G3_combined_strong_r1,1009,flat1000_50_0,Flat,ok,1081,40.914
+G3_combined_strong_r1,1009,le450_15a,Leighton,ok,0,0.845
+G3_combined_strong_r1,1009,le450_25b,Leighton,ok,0,0.032
+G3_combined_strong_r1,1009,DSJR500.1,Geometric / spatial,ok,0,0.031
+G3_combined_strong_r1,1009,miles1000,Geometric / spatial,ok,0,0.027
+G3_combined_strong_r1,1009,fpsol2.i.2,Register allocation,ok,0,6.019
+G3_combined_strong_r1,1009,inithx.i.2,Register allocation,ok,0,6.023
+G3_combined_strong_r1,1009,queen11_11,Structured,ok,8,40.85
+G3_combined_strong_r1,1009,myciel7,Structured,ok,0,0.022

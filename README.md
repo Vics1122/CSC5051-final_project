@@ -1,5 +1,16 @@
 # CSC5051 Final Project · RSI Graph Coloring
 
+## Final evaluation update (2026-12-24)
+
+The development results below describe the historical research stages, not the final project status. Sealed evaluation has since been completed independently.
+
+- [Historical Low and supplemental Strong High sealed aggregate results](https://github.com/Vics1122/CSC5051-final_project/commit/aaf9782a456c81da51975eb76d6a0a24e379ebbf) (the High study reused the historical sealed split; two independent research runs per arm).
+- [Expanded public external DIMACS diagnostic](evaluator_handoff/external-dimacs-expanded-20261224/README.md): 12 new graphs, six families, seven Low frozen solvers, two solver seed settings, all 168 valid outputs. Strong G3 mean total conflicts 1212.5 to 1072; four wins, seven ties, one loss, with most net improvement concentrated in one graph.
+- [Frozen public-development solver source and hashes](evaluator_handoff/frozen_public_solvers/README.md). No sealed inputs, reference anchors, sensitive per-instance diagnostics, or complete private bundles are included.
+- The development-side historical reproduction instructions and metered usage audit remain below.
+
+
+
 基于 RSI-Exam 官方图着色任务，比较算法代码继承、记忆规则优化及两者组合。研究系统为官方 DeepSeek Harness + `deepseek-flash`。
 
 ## 三组设计

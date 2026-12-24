@@ -1,0 +1,1164 @@
+[
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1209,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 2.745
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 24.917
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 14.323
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1202,
+        "seconds": 40.193
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.314
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.005
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 40.002
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.005
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.01
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 6,
+        "seconds": 40.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.001
+      }
+    ],
+    "method": "B0",
+    "container_seconds": 164.771
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1179,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 4.222
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 28.194
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 6.817
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1171,
+        "seconds": 43.166
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 20.706
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 43.002
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.005
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.005
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.008
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 7,
+        "seconds": 43.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      }
+    ],
+    "method": "G1_algorithm_original_r1",
+    "container_seconds": 190.319
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1209,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 2.864
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 25.449
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 14.658
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1202,
+        "seconds": 44.182
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.33
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.007
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 44.002
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.009
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 6,
+        "seconds": 44.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      }
+    ],
+    "method": "G2_memory_original_r1",
+    "container_seconds": 177.716
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1209,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 2.853
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 25.302
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 14.424
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1202,
+        "seconds": 44.272
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.254
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 44.003
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.009
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 6,
+        "seconds": 44.002
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      }
+    ],
+    "method": "G3_combined_original_r1",
+    "container_seconds": 177.037
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1074,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 5.936
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 26.355
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 13.194
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1065,
+        "seconds": 38.908
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.926
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.056
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 5.977
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.016
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.051
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.087
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 9,
+        "seconds": 38.9
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.014
+      }
+    ],
+    "method": "G1_algorithm_strong_r1",
+    "container_seconds": 133.14
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1169,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 41.0
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 2,
+        "seconds": 41.001
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 65,
+        "seconds": 41.001
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1093,
+        "seconds": 41.004
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 15.823
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.023
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.028
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.076
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.02
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.025
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 8,
+        "seconds": 41.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.016
+      }
+    ],
+    "method": "G2_memory_strong_r1",
+    "container_seconds": 223.86
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 0,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1055,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 13.928
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 11.669
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 16.52
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1047,
+        "seconds": 40.927
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.495
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.029
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 4.025
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.072
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 6.019
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 6.023
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 8,
+        "seconds": 40.85
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.02
+      }
+    ],
+    "method": "G3_combined_strong_r1",
+    "container_seconds": 144.265
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1216,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 4.643
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 40.009
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 35.326
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1191,
+        "seconds": 40.162
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 16,
+        "seconds": 40.003
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 40.002
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.005
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.008
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 7,
+        "seconds": 40.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.001
+      }
+    ],
+    "method": "B0",
+    "container_seconds": 241.138
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1204,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.628
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 27.553
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 25.995
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1183,
+        "seconds": 43.165
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 14,
+        "seconds": 43.003
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 43.002
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.005
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.009
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 6,
+        "seconds": 43.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.001
+      }
+    ],
+    "method": "G1_algorithm_original_r1",
+    "container_seconds": 228.313
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1205,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 4.532
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 44.012
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 35.715
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1191,
+        "seconds": 44.17
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 5,
+        "seconds": 44.004
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 44.002
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.006
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.009
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 7,
+        "seconds": 44.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.001
+      }
+    ],
+    "method": "G2_memory_original_r1",
+    "container_seconds": 261.414
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1213,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 4.627
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 44.016
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 34.9
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1191,
+        "seconds": 44.21
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 13,
+        "seconds": 44.006
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.007
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 44.003
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.003
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.008
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.01
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 7,
+        "seconds": 44.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.002
+      }
+    ],
+    "method": "G3_combined_original_r1",
+    "container_seconds": 260.75
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1081,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 5.861
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.766
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 37.933
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1072,
+        "seconds": 38.905
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.597
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.049
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.181
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.011
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.051
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.093
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 9,
+        "seconds": 38.9
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.015
+      }
+    ],
+    "method": "G1_algorithm_strong_r1",
+    "container_seconds": 127.023
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1231,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 3.768
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.198
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 71,
+        "seconds": 41.0
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1152,
+        "seconds": 41.006
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 1,
+        "seconds": 41.0
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.021
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.021
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.438
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.055
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.025
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 7,
+        "seconds": 41.001
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.013
+      }
+    ],
+    "method": "G2_memory_strong_r1",
+    "container_seconds": 172.338
+  },
+  {
+    "budget_override": null,
+    "seed_offset": 1009,
+    "ok_graphs": 12,
+    "total_graphs": 12,
+    "total_conflicts": 1089,
+    "per_graph": [
+      {
+        "name": "DSJC125.5",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 1.601
+      },
+      {
+        "name": "DSJC250.9",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 16.152
+      },
+      {
+        "name": "flat300_26_0",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 27.036
+      },
+      {
+        "name": "flat1000_50_0",
+        "status": "ok",
+        "conflicts": 1081,
+        "seconds": 40.914
+      },
+      {
+        "name": "le450_15a",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.845
+      },
+      {
+        "name": "le450_25b",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.032
+      },
+      {
+        "name": "DSJR500.1",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.031
+      },
+      {
+        "name": "miles1000",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.027
+      },
+      {
+        "name": "fpsol2.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 6.019
+      },
+      {
+        "name": "inithx.i.2",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 6.023
+      },
+      {
+        "name": "queen11_11",
+        "status": "ok",
+        "conflicts": 8,
+        "seconds": 40.85
+      },
+      {
+        "name": "myciel7",
+        "status": "ok",
+        "conflicts": 0,
+        "seconds": 0.022
+      }
+    ],
+    "method": "G3_combined_strong_r1",
+    "container_seconds": 142.343
+  }
+]

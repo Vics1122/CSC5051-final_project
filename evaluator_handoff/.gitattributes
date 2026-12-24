@@ -1,0 +1,3 @@
+# Keep originally hashed code and evidence byte-exact across platforms.
+/frozen_public_solvers/** -text
+/external-dimacs-expanded-20261224/container_probe.py -text
